@@ -40,7 +40,7 @@ Where nint is the number of integrals in the list and Index is the label for the
 Problem:   
 1. 	Determine the structure of the 3x3 matrix if the non-zero matrix elements for c_i have  i integrals. 
 
-2.	What would happen the diagonals are missing?
+2.	What would happen if the diagonals are missing?
  
 3.      Take the output from RANGULAR, before sorting, and arrange into list format.
 
